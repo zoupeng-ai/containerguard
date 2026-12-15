@@ -247,10 +247,50 @@
     }
     footer a { color: var(--accent); text-decoration: none; }
     footer a:hover { text-decoration: underline; }
+    .suite-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      margin-bottom: 14px;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 0.8rem;
+    }
+    .suite-nav .suite-title {
+      font-weight: 700;
+      color: var(--muted);
+      margin-right: 4px;
+    }
+    .suite-nav a {
+      text-decoration: none;
+      color: var(--text);
+      padding: 3px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      font-weight: 600;
+    }
+    .suite-nav a:hover { border-color: var(--accent); color: var(--accent); }
+    .suite-nav a.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #051320;
+    }
   </style>
 </head>
 <body>
   <div class="wrap">
+    <nav class="suite-nav" aria-label="CI &amp; AppSec Hardening Suite">
+      <span class="suite-title">CI &amp; AppSec Hardening Suite:</span>
+      <a class="active" aria-current="page" href="https://zoupeng-ai.github.io/containerguard/">ContainerGuard</a>
+      <a href="https://zoupeng-ai.github.io/evalgate/">EvalGate</a>
+      <a href="https://zoupeng-ai.github.io/actionguard/">ActionGuard</a>
+      <a href="https://zoupeng-ai.github.io/regexsafe/">RegexSafe</a>
+      <a href="https://zoupeng-ai.github.io/">All 31 Apps &rarr;</a>
+    </nav>
     <header>
       <div class="brand">
         <h1>ContainerGuard <span class="badge">18 CIS &amp; Layer Rules · 100% Offline</span></h1>
