@@ -1,0 +1,28 @@
+{
+  "name": "containerguard",
+  "version": "1.0.0",
+  "description": "Zero-upload Dockerfile, Kubernetes YAML, and Docker Compose CIS security & layer-cache auditor",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "containerguard": "./bin/containerguard.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "sync-docs": "mkdir -p docs/assets && cp src/parser.mjs src/analyzer.mjs docs/assets/"
+  },
+  "keywords": [
+    "dockerfile",
+    "kubernetes",
+    "docker-compose",
+    "cis-benchmark",
+    "container-security",
+    "devsecops",
+    "linter",
+    "offline"
+  ],
+  "author": "zoupeng-ai"
+}
